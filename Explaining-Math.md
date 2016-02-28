@@ -78,6 +78,7 @@ because similarity transforms must be rational, but we will not get into it for 
 
 Now if we have two fingers sliding from (s1, s2) to (d1, d2), what should be the rotscal
 matrix?
+
     R = rotscal(d1 - s1, d2 - s2)
 
 What about the vector part of the translation? When s1 should finally reach d1, so we need an
