@@ -66,7 +66,7 @@ Now if we were to scale this, by some length, we would get some number multiplie
     c = dot(a, b) / (|a||b|)
     s = wedge(a, b) / (|a||b|)
 
-But when find out the rotation matrix, it should have a scale given by |b| / |a|, so:
+Final rotation + scaling matrix, it should have a scale given by |b| / |a|, so:
 
     rotscal, b) = |b|/|a| [ (c, s),  (-s, c) ]
     rotscal(a, b) = 1/|a||a| [ (dot, wedge),  (-wedge, dot) ]
