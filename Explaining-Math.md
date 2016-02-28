@@ -50,7 +50,7 @@ you will realize this is actually a proof for the same, but I am not taking that
 Now let us concentrate on rotations, what should A be if we are simply rotating by (1,0) to some
 (c, s) whose length is 1. It is simple, ex=(1,0) becomes (c,s) by definition, and ey=(0, 1) becomes (-s, c). 
 Because we want something for which dot goes to zero, and wedge is 1, just like what would happen when ex
-and ey are operated. Just be coordinate system change, dot and wedge shouldn't change unless you are scaling.
+and ey are operated. Just because coordinate system changes dot and wedge shouldn't change unless you are scaling.
 
     dot ( (c, s), (-s,c) ) = -cs + sc = 0
     wedge( (c, s), (-s, c) ) = c^2 + s^2 = dot( (c,s), (c,s) ) = 1
